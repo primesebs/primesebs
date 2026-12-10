@@ -20,7 +20,7 @@
         </tr>
         <tr>
           <td>
-            <a href="https://your-second-website.com">
+            <a href="https://hood-net.straw.page">
               <img width="150" height="150"
               <img src="https://cdn.phototourl.com/member/2026-12-10-bfd733df-4664-4a4c-9ea4-134ae731c8d7.png" width="100%" alt="Second website" />
             </a>
