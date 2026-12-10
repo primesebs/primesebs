@@ -30,7 +30,7 @@
           <td>
             <a href="https://your-third-website.com">
               <img width="150" height="150"
-              <img src="YOUR_THIRD_IMAGE_URL" width="100%" alt="Third website" />
+              <img src="https://cdn.phototourl.com/member/2026-12-10-3c37b363-56b1-45c0-9061-df177f50989c.png" width="100%" alt="Third website" />
             </a>
           </td>
         </tr>
