@@ -6,7 +6,8 @@
 <table>
   <tr>
     <td width="75%" valign="top">
-      <img src="https://cdn.phototourl.com/member/2026-12-10-5d764adb-d686-4657-b44d-3ee88440fedf.png" width="100%" alt="Main card" />
+      <img width="600" height="600"
+      <img src="https://cdn.phototourl.com/member/2026-12-10-96c3d6b3-a9de-4e88-ae1e-b0cb95b83e6d.png" width="100%" alt="Main card" />
     </td>
     <td width="25%" valign="top">
       <table>
