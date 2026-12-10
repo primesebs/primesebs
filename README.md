@@ -13,7 +13,7 @@
         <tr>
           <td>
             <a href="https://your-first-website.com">
-              <img width="200" height="200"
+              <img width="150" height="150"
               <img src="https://cdn.phototourl.com/member/2026-12-10-c0e1bd33-4176-448a-ad54-58e151525285.png" width="100%" alt="First website" />
             </a>
           </td>
