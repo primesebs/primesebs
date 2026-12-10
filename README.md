@@ -43,7 +43,4 @@
     </td>
   </tr>
 </table>
-  
-<div align="center
-  
 <img width="" height="" alt="Untitled7_20261209231747" src="https://github.com/user-attachments/assets/7536cc15-67b0-44d4-aa4a-65054ce762ce" />
