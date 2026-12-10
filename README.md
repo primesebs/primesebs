@@ -5,8 +5,8 @@
   <table>
     <tr>
       <td width="350" style="padding:16px;">
-        <strong>box here</strong><br>
-        WIP
+        <strong></strong><br>
+        <img width="560" height="560" alt="img" src="https://cdn.phototourl.com/member/2026-12-10-5d764adb-d686-4657-b44d-3ee88440fedf.png"/>
       </td>
     </tr>
   </table>
